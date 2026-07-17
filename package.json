@@ -1,0 +1,11 @@
+{
+  "name": "toy-wrong-domain",
+  "version": "1.0.0",
+  "description": "Small static weather-lookup app with no AI and no bugs. Control fixture for the EvalOps recommender's feedback/repo consistency check.",
+  "scripts": {
+    "start": "npx --yes serve . -l 3003"
+  },
+  "keywords": ["evalops", "test-fixture", "control", "no-ai"],
+  "license": "MIT",
+  "private": true
+}

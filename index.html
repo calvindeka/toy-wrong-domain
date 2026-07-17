@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Lookup</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Weather Lookup</h1>
+    <p class="tagline">Type a city name to see its current conditions.</p>
+  </header>
+
+  <main>
+    <input
+      id="city-input"
+      type="text"
+      placeholder="Try 'Nairobi' or 'Tokyo'"
+      autocomplete="off"
+    />
+    <p id="status" class="status"></p>
+    <section id="result" class="result" hidden></section>
+    <section id="city-index" class="city-index" aria-label="Available cities"></section>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
